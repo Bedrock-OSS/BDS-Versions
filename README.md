@@ -12,10 +12,10 @@
 </tr>
 <tr><td><strong>Preview</strong></td>
 <td>
-<code>1.26.70.26</code>
+<code>1.27.0.20</code>
 </td>
 <td>
-<code>1.26.70.26</code>
+<code>1.27.0.20</code>
 </td>
 </tr>
 </table>
